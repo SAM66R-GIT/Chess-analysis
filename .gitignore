@@ -1,0 +1,11 @@
+.venv/
+.env
+engine/
+cache/
+__pycache__/
+*.pyc
+client_secret.json
+token.json
+token.pickle
+*.mp4
+*.mkv

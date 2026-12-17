@@ -1,0 +1,9 @@
+Backup of the local working files before cloud-deployment changes.
+
+Modified for cloud compatibility: app.py, engine.py, requirements.txt.
+(analysis.py, chesscom.py, templates/, static/ were not changed.)
+
+To roll back to the exact pre-cloud version:
+  Copy backup_local_working\app.py, backup_local_working\engine.py,
+  and backup_local_working\requirements.txt back into the project root folder,
+  overwriting the cloud-ready versions.

@@ -1,0 +1,24 @@
+.git
+.gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+cache/
+backup_local_working/
+engine/stockfish.exe
+*.png
+*.jpg
+*.jpeg
+chess move symbols.jpg
+ui_test.js
+ui_test2.js
+test_pipeline.py
+check_ids.js
+setup.py
+RUN.txt
+Dockerfile
+.dockerignore

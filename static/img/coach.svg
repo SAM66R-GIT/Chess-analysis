@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Coach avatar: flat cartoon bearded chess coach (head & shoulders) -->
+  <circle cx="60" cy="60" r="60" fill="#413d39"/>
+  <!-- suit jacket -->
+  <path d="M14 120c3-24 18-36 46-36s43 12 46 36z" fill="#2e3d5c"/>
+  <!-- shirt -->
+  <path d="M46 87l14 15 14-15 7 5-21 24-21-24z" fill="#f2f2f2"/>
+  <!-- tie -->
+  <path d="M60 101l5 6-5 13-5-13z" fill="#93323d"/>
+  <!-- neck -->
+  <rect x="50" y="70" width="20" height="20" rx="9" fill="#d9a06b"/>
+  <!-- ears -->
+  <circle cx="36" cy="54" r="5.5" fill="#e8b98c"/>
+  <circle cx="84" cy="54" r="5.5" fill="#e8b98c"/>
+  <!-- head -->
+  <ellipse cx="60" cy="52" rx="24" ry="26" fill="#e8b98c"/>
+  <!-- hair -->
+  <path d="M35 50c0-17 11-27 25-27s25 10 25 27c-1-11-6-15-12-16-7-1-9-4-14-4-6 0-9 4-15 5-6 1-9 5-9 15z" fill="#6b4a2f"/>
+  <!-- beard -->
+  <path d="M39 57c1 14 10 23 21 23s20-9 21-23c-3 10-10 15-21 15s-18-5-21-15z" fill="#6b4a2f"/>
+  <!-- mustache -->
+  <path d="M49 63c4-2 7-2 11 0 4-2 7-2 11 0-2 3-6 4-11 4s-9-1-11-4z" fill="#5d3f27"/>
+  <!-- eyebrows -->
+  <path d="M45 44q5-3 10 0" stroke="#5d3f27" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M65 44q5-3 10 0" stroke="#5d3f27" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="50" cy="50" r="2.7" fill="#2b2b2b"/>
+  <circle cx="70" cy="50" r="2.7" fill="#2b2b2b"/>
+  <!-- smile -->
+  <path d="M53 70q7 5 14 0" stroke="#3a2a1e" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>

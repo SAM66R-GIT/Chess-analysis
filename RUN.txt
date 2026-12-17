@@ -1,0 +1,94 @@
+==============================================================
+ CHESS GAME REVIEW - HOW TO RUN (Windows)
+==============================================================
+
+All commands are run from THIS folder
+(C:\Users\SAMEER\Documents\Chess analysis).
+Open a terminal here, or run them one by one below.
+
+
+--------------------------------------------------------------
+ FIRST TIME ONLY (setup - do this once)
+--------------------------------------------------------------
+
+Step 1. Create the virtual environment (already done if the
+        .venv folder exists - skip if it does):
+
+        python -m venv .venv
+
+Step 2. Install the Python dependencies into the venv:
+
+        .venv\Scripts\pip.exe install -r requirements.txt
+
+Step 3. Run the one-time setup script. This downloads the
+        Stockfish engine into the engine\ folder and tests it:
+
+        .venv\Scripts\python.exe setup.py
+
+        You should see:  [OK] Stockfish is ready
+
+
+--------------------------------------------------------------
+ EVERY TIME (start the app)
+--------------------------------------------------------------
+
+Step 4. Start the Flask server:
+
+        .venv\Scripts\python.exe app.py
+
+Step 5. Your browser opens automatically at:
+
+        http://127.0.0.1:5000
+
+        If it does not open automatically, copy/paste that
+        address into your browser yourself.
+
+Step 6. Paste a chess.com game URL, e.g.:
+
+        https://www.chess.com/game/live/1234567890
+        https://www.chess.com/game/daily/1234567890
+
+        and click "Import & Review".
+
+Step 7. Stop the server when you are done:
+
+        Press:  Ctrl + C
+        (in the terminal window where it is running)
+
+
+--------------------------------------------------------------
+ TROUBLESHOOTING
+--------------------------------------------------------------
+
+"python is not recognized"
+    -> Use "py -m venv .venv" instead of "python -m venv .venv",
+       or install Python from python.org and check
+       "Add to PATH" during install.
+
+"Stockfish not found" or setup.py download failed
+    -> Download Stockfish yourself from
+       https://github.com/official-stockfish/Stockfish/releases
+       (windows-x64 zip), extract stockfish.exe, and put it in
+       the engine\ folder of this project.
+
+"Address already in use" / port 5000 busy
+    -> Another program is using port 5000. Close it, or edit
+       PORT at the top of app.py to use 8000 instead.
+
+"Invalid game URL" or import failed
+    -> Make sure the link is a real chess.com game link like
+       https://www.chess.com/game/live/1234567890 (click the
+       share icon on chess.com to copy the game link).
+
+"chess.com returned an error (HTTP 403)"
+    -> chess.com temporarily rate-limited the request. Wait a
+       few seconds and click "Import & Review" again - it usually
+       works on the second try. Internet connection required.
+
+Analysis seems slow
+    -> The first (overview) pass takes ~10-15 seconds per game.
+       Deep analysis of a clicked move takes 1-3 seconds.
+       Results are cached: reopening the same game is instant.
+
+Wrong Python packages / weird errors after changes
+    -> Delete the .venv folder and redo Step 1-3 above.
